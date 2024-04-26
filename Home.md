@@ -1,0 +1,1 @@
+Чтобы начать использование приложения необходимо зарегистрироваться, нажав на соответствующую кнопку.![](https://github.com/malikovmax/INSURANCE_PROJECT/blob/master/mobile/1.jpg)
